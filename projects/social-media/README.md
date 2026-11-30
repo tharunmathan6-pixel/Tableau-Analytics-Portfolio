@@ -15,3 +15,9 @@ Tableau
 [Sentiment140](https://www.kaggle.com/datasets/kazanova/sentiment140)
 
 Reference from earlier project code or matching dataset characteristics; exact final workbook version has not been independently verified.
+
+## Dashboard preview
+
+![Conceptual dashboard wireframe](dashboard-preview.svg)
+
+Illustrative layout only; not an actual rendered dashboard or data visualization.
