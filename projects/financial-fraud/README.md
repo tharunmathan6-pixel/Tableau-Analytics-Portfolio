@@ -15,3 +15,9 @@ Tableau
 [Credit Card Fraud](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud)
 
 Reference from earlier project code or matching dataset characteristics; exact final workbook version has not been independently verified.
+
+## Dashboard preview
+
+![Conceptual dashboard wireframe](dashboard-preview.svg)
+
+Illustrative layout only; not an actual rendered dashboard or data visualization.
